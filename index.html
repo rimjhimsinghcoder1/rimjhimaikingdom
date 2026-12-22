@@ -35,7 +35,7 @@
   --grid:rgba(124,58,237,.06);
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-h®l{scroll-behavior:smooth;}
+html{scroll-behavior:smooth;}
 body{background:var(--void);color:var(--text);font-family:'Rajdhani',sans-serif;overflow-x:hidden;cursor:default;}
 
 /* ── SCROLLBAR ── */
@@ -1245,9 +1245,9 @@ function openCity(key) {
   const title = document.getElementById('pp-title');
   title.textContent = d.title;
   title.style.color = d.color;
-  document.getElementById('pp-problems').innerH®L = d.problems.map(p=>`<li>${p}</li>`).join('');
+  document.getElementById('pp-problems').innerHTML = d.problems.map(p=>`<li>${p}</li>`).join('');
   document.getElementById('pp-solution').textContent = d.solution;
-  document.getElementById('pp-stack').innerH®L = d.stack.map(s=>`<span style="color:${d.color};border-color:${d.color}50;background:${d.color}10">${s}</span>`).join('');
+  document.getElementById('pp-stack').innerHTML = d.stack.map(s=>`<span style="color:${d.color};border-color:${d.color}50;background:${d.color}10">${s}</span>`).join('');
   const panel = document.getElementById('cityPanel');
   panel.classList.add('open');
   setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'nearest'}),100);
@@ -1258,4 +1258,4 @@ function closeCity() {
 }
 </script>
 </body>
-</h®l>
+</html>
