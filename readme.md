@@ -3,7 +3,11 @@
 > *"Where Knowledge Flows Like Raindrops"*
 
 **One of the world's first navigable agentic AI ecosystems, built solo.**
-Founded by **Rimjhim (Rémy) Singh** · Rikanverse® Ltd., London
+
+**Founder & Developer:** Rimjhim (Rémy) Singh  
+**Research & Development:** Rikanverse – AI Research & Engineering Lab, London, UK  
+
+*R&D initiated in August 2025 under the name Rikanverse, followed by formal incorporation as Rikanverse Ltd. in May 2026.*
 
 ![Status](https://img.shields.io/badge/status-systems%20online-brightgreen)
 ![Language](https://img.shields.io/badge/built%20with-Python-blue)
