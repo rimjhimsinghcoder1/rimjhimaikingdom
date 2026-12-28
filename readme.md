@@ -106,53 +106,14 @@ From the research paper *Architecting & Engineering Production-Grade Agentic AI 
 
 > Implementation details are withheld because the systems are under commercial development.
 
----
-
-### Publications
-
-**Forthcoming**
-- Fullard, J., **Singh, R.**, & Ventura-Coello, S. *When the gold standard meets the classroom: Risk of bias and the limits of RCTs in education.* **Nature Human Behaviour** (in press)
-
-**Book & Chapter**
-- **Singh, R.** (2022). *Puzzles of Labour Economics.* Eliva Press · [Amazon](https://www.amazon.co.uk/Puzzles-Labour-Economics-Rimjhim-Singh/dp/999498487X)
-- **Singh, R.** (2016). *Sport and Anti-Sport: Big Game Hunting in Jim Corbett's India.* In *Sport, Identity and Community*, Brill · [DOI](https://doi.org/10.1163/9781848884526_005) · presented at the University of Oxford
-
-**Peer-Reviewed**
-- **Singh, R.** (2026). *Architecting & Engineering Production-Grade Agentic AI for Industry-Specific Needs.* IJFMR, [DOI](https://www.ijfmr.com/papers/2026/6/91853.pdf))
-- **Singh, R.** (2026). *Engineering Reliable Agentic AI: Decision-Making in Real-World Deployments.* IJFMR, 8(6) · [DOI](https://www.ijfmr.com/research-paper.php?id=91388) 
-- **Singh, R.** (2024). *Decoding the Obesity Puzzle in Peru, Colombia, and Mexico.* IJHSSM, 4(6) · [DOI](https://doi.org/10.5281/zenodo.23871159) · ML study
-- **Singh, R.** (2024). *The Puzzle of Economic Development.* IJHSSM, 4(6) · [DOI](https://doi.org/10.5281/zenodo.23866917) · ML study
-- **Singh, R.** (2022). *Multimarket Contacts with Trade Costs and Distance Cost.* JBMIS, 9(1) · [D01](https://qtanalytics.in/journals/index.php/JBMIS/article/view/1496/848) · Game theory
-- **Singh, R.** (2022). *Capital Account Liberalization Debates.* Veethika, 8(4) · [DOI](https://qtanalytics.in/journals/index.php/VEETHIKA/article/view/1573/952)
-- **Singh, R.** (2022). *An Analysis of the Status and Potential of the Delhi Tourism Industry.* JBMIS, 9(2) · [DOI](https://qtanalytics.in/journals/index.php/JBMIS/article/view/1541/935)
-- **Singh, R.** (2022). *Curbing Child Labour is the Da Vinci Code of Economic Development.* Veethika, 8(2) · [DOI](https://qtanalytics.in/journals/index.php/VEETHIKA/article/view/1495/847)
-- **Singh, R.** (2021). *Analyzing the Impact of the Economic Crisis in Greece on the U.S.* JBMIS, 8(2) · [DOI](https://qtanalytics.in/journals/index.php/JBMIS/article/view/1508/865) · Econometrics
-
-Also: [Letter to the Editor, *The Hindu*](https://www.thehindu.com/opinion/letters/article16530807.ece)
-</details>
-
-### Tech articles on Medium
-- Designing Reliable AI Systems: My Engineering Approach Across RAG, Agents, and Real-World Workflows
-- Why Your AI Project Failed and How to Fix It
-- How to Validate AI-Generated Python Code
-- I Built One of the World's First Navigable & Interactive Agentic AI Virtual City Experience Web App!
-- Tired of Writing Docstrings? GitHub Copilot Has You Covered!
 
 ---
 
 ## Founder
 
-**Rimjhim (Rémy) Singh**: AI Engineer · Technical AI Product Architect · Economist · Founder of Rikanverse® Ltd., London
+**Rimjhim (Rémy) Singh**: AI Engineer · Technical AI Product Architect · Economist · Founder of Rikanverse®, London
 
-- Sole architect and developer of Rimjhim AI Kingdom; has engineered 10+ AI agents
-- Specialises in agentic AI, LLM automation, NLP, RAG pipelines and scalable ML systems
-- MSc in Behavioural & Data Science, University of Warwick; Master's in Quantitative Economics
-- Google Certified AI Professional
-- Former Senior AI Engineer at a London-based company, architecting enterprise GenAI workflows for startups in 60+ countries
-- Former Assistant Professor; 15+ published research articles
-- Economics Honours, Ramjas College, University of Delhi (Overall Rank 1)
 
-> *"AI isn't just about algorithms. It's about impact. Every solution should solve a real problem, deliver measurable value, and unlock new possibilities."*
 
 ---
 
